@@ -1,8 +1,8 @@
 # 지역 이야기 텍스트의 인물 관계망 및 서사적 감성 분석
 빅데이터와 분석 수업에서 진행한 지역 이야기 텍스트 분석 프로젝트 결과입니다.  
 파일이 커서 미리보기 지원이 어렵습니다. 다음 링크에서 확인해주십시오.  
-링크: [코랩 링크](https://colab.research.google.com/drive/18H1WaV22XbtPzxx_9zVgn6dseSvBhk0s#scrollTo=VxmfPHRq3joK)  
-제작자: 한국전통문화대학교 융합고고학과 20221069 송미현  
+* 링크: [코랩 링크](https://colab.research.google.com/drive/18H1WaV22XbtPzxx_9zVgn6dseSvBhk0s#scrollTo=VxmfPHRq3joK)  
+* 제작자: 한국전통문화대학교 융합고고학과 20221069 송미현  
 
 ## 프로젝트 개요
 본 프로젝트는 전국 각 지역의 문화 이야기 텍스트 데이터를 분석하여, 지역별 서사의 고유한 특징과 인물 관계의 구조를 규명하는 데이터 분석 연구입니다.
