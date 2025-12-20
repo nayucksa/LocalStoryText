@@ -6,12 +6,12 @@
 텍스트 마이닝과 소셜 네트워크 분석 기법을 활용하여, 지역별 핵심 키워드, 감성적 분위기, 그리고 역사 인물 간의 관계망을 시각화하고 해석함으로써 지역 문화 콘텐츠 개발을 위한 기초 자료를 제공하는 것을 목적으로 합니다.
 
 ## 사용 기술 및 라이브러리
-Language: Python 3.x
-Data Processing: Pandas, NumPy, Regular Expressions (re)
-NLP: KoNLPy (Okt Analysis)
-Sentiment Analysis: KNU 한국어 감성사
-Network Analysis: NetworkX (Community detection, Centrality)
-Visualization: Matplotlib, WordCloud
+* Language: Python 3.x
+* Data Processing: Pandas, NumPy, Regular Expressions (re)
+* NLP: KoNLPy (Okt Analysis)
+* Sentiment Analysis: KNU 한국어 감성사
+* Network Analysis: NetworkX (Community detection, Centrality)
+* Visualization: Matplotlib, WordCloud
 
 ## 분석 프로세스
 본 프로젝트는 크게 4단계의 분석 과정을 거쳤습니다.
